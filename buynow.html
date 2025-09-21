@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-image: url('https://lh5.googleusercontent.com/1nzLy1yNtdCP0baVpRRbyJCixOvOgOhScU1rnvQQ5o5ADXa6nY90ypu8RhZAiuMz4YH5tauw7o6hhUygKw0KHwTcpNjki0eAMBtcnIzVRD5wzt4juZWQ-4mqo-S_lgdAeg=w1280');
+            background-size: cover; 
+            background-position: center center; 
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            color: #333;
+            color: black;
+        }
+        
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.9); /* Adjust the alpha value for transparency */
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 400px;
+        }
+        
+
+        h1 {
+            color: #e44d26; /* Adjust the color to match your restaurant's theme */
+            align-items: left;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: #e44d26; /* Adjust the color to match your restaurant's theme */
+            color: white;
+            cursor: pointer;
+        }
+
+        input[type="Pay"]:hover {
+            background-color: #d04121; /* Adjust the color to match your restaurant's theme */
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PAYMENT</h1>
+        <p>
+        </p>
+
+        <br action="/submit_form.php" method="post">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+                <br>
+                <label for="enter">Enter List</label>
+                <input type="text" id="enter" name="enter" >
+                <br>
+                <p>In Which Type</p>
+                <label>
+                    <input type="checkbox" name="option1" value="Option 1">
+                    Kilograms
+                </label>
+                <label>
+                    <input type="checkbox" name="option2" value="Option 2">
+                    Pound
+                </label>
+                <label>
+                    <input type="checkbox" name="option3" value="Option 3">
+                    Liter
+                </label>
+
+
+
+
+        <br>
+        <label for="quantites">Quantities</label>
+
+        <select name="quantites" id="quantites">
+          <option value="qun">Choose Quantity</option>
+          <option value="qun1">1</option>
+          <option value="qun2">2</option>
+          <option value="qun3">3</option>
+          <option value="qun4">4</option>
+          <option value="qun5">5</option>
+          <option value="qun6">6</option>
+        </select>
+            <br>
+        <button type="PAY">PAY</button>
+        </form>
+    </div>
+</body>
+</html>

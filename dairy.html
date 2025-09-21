@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+    <title>Dairy Products</title>
+    <head>
+        <meta name="viewport" content="width=reflexive, initial-scale=1.0">
+        <style>
+            body{
+                background-image: url("https://media.istockphoto.com/id/544807136/photo/various-fresh-dairy-products.jpg?s=612x612&w=0&k=20&c=U5T70bi24itoTDive1CVonJbJ97ChyL2Pz1I2kOoSRo=");
+                background-repeat: no-repeat;
+                background-position: fixed;
+                background-attachment: fixed;
+                background-size:cover;
+                background-blend-mode: darken;
+                background-color: rgba(0,0,0,0.7);
+                margin:0%;
+                margin: 0%;
+            }
+            ul{
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+                overflow: hidden;
+            }
+            li{
+                float: left;
+            }
+            li a{
+                display: block;
+                padding: 8px;
+                color: azure;
+                text-decoration: none;
+                font-size: 20px;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            li a:hover{
+                background-color: rgba(255,255,255,0.7);
+            }
+           
+            input{
+                float: right;
+            }
+            .div1{
+                height:660px;
+                background-color:rgb(250, 250, 250);
+            }
+            .container{
+                width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .box{
+                width: 40%;
+                float: left;
+                background-color: rgb(250,250,250) ;
+                border-radius: 5px;
+                padding: 60px;
+                
+            }
+            .center{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 50%;
+            }
+            .center2{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 70%;
+            }
+            .center3{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 80%;
+            }
+            .center4{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 72%;
+            }
+            .center5{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 83%;
+            }
+            .center6{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 63%;
+            }
+            .div2{
+                height:1450px;
+                background-color:rgb(0, 0, 0);
+            }
+            .box2{
+                width: 20%;
+                float: left;
+                background-color: rgb(0,0,0) ;
+                border-radius: 5px;
+                padding: 60px;
+                border: 1px solid white;
+                box-shadow: 5px 10px;
+                margin: 30px;
+            }
+            .box3{
+                width: 70%;
+                float: right;
+                border-radius: 5px;
+                padding: 60px;
+                border: 1px solid white;
+                box-shadow: 5px 10px;
+            }
+            
+            .center:hover{
+               transform: scale(1.2); 
+            }
+            .box2:hover{
+               transform: scale(1.2); 
+            }
+            .button{
+                border-radius: 30%;
+                height: 50px;
+                width: 100px;
+                border-color: azure;
+                color: azure;
+                background-color: rgba(0,0,0,0.7);
+            }
+            .button:hover{
+                transform: scale(1.2);
+            }
+            .div3{
+                width: 300px;
+                padding: 50px;
+                margin: 50px;
+                color: azure;
+                background-color: rgba(0,0,0,0.7);
+            }
+            footer{
+                width: 100%;
+                position: relative;
+                bottom: 0;
+                color: #fff;
+                padding: 100px 0 30px;
+                font-size: 13px;
+                line-height: 20px;
+                background: rgba( 0,0,0,0.7) url(https://media.istockphoto.com/id/1257043592/photo/black-shopping-basket-on-black-background.jpg?s=612x612&w=0&k=20&c=GWuNHR_GEds3RbXygpUAeNEndmDzsfOkx3ZjiaHsXyM=);
+                background-size: cover;
+                background-blend-mode: darken;
+            }
+            .footer1{
+                width: 85%;
+                margin: auto;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: flex-start;
+                justify-content: space-between;
+            }
+            .footer2{
+                flex-basis: 25%;
+                padding: 10px;
+            }
+            .footer2:nth-child(2), .footer2:nth-child(3){
+                flex-basis: 15%;
+            }
+            .footlogo{
+                width: 80px;
+                margin-bottom: 20px;
+                border-radius: 50px;
+            }
+            .footer2 h3{
+                width: fit-content;
+                margin-bottom: 40px;
+                position: relative;
+            }
+            .footer2 ul li{
+                list-style: none;
+                margin-bottom: 12px;
+                cursor: pointer;
+            }
+            .footer2 ul li a{
+                text-decoration: none;
+                color: white;
+            }
+            hr{
+                width: 90%;
+                border: 0;
+                border-bottom: 1px solid gray;
+                margin: 20px auto;
+            }
+            .copyright{
+                text-align: center;
+            }
+            .sechead1{
+                text-align: center;
+                font-size: 40px;
+                padding-top: 80px;
+            }
+            #one{font-family: Georgia, 'Times New Roman', Times, serif;color: aliceblue;text-align: center;font-size: 50px;}
+            #two{font-family: Georgia, 'Times New Roman', Times, serif;color: aliceblue;text-align: center;font-size: 20px;}
+            #three{font-family:Arial, Helvetica, sans-serif;background-color: lavenderblush;color: black;}
+        </style>
+        <body>
+            <ul>
+                <li><a href="food.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li><a href="contactus.html">Register</a></li>
+                <input type="button" value="Search">&nbsp;&nbsp;<input style="background-color: rgba(255,255,255,0.8);border-radius: 5px;height: 30px;font-family: 'Times New Roman', Times, serif;width: 100;color: black;" type="search" placeholder="Search from here"&nbsp;>
+            </ul>
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1 id="one">Dairy Products</h1>
+            <br>
+            <br>
+            <br>
+            <br>
+            <div class="div2">
+                <div class="container">
+                    <br>
+                    <div class="box2">
+                        <img style="border-radius: 100%;" src="https://wallpaperaccess.com/full/3927570.jpg" alt="dine in"class="center2"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Paneer</h1>
+                            <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://media.istockphoto.com/id/1297005860/photo/raw-milk-being-poured-into-container.jpg?s=612x612&w=0&k=20&c=5Xumh49_zYs9GjLkGpZXM41tS17K8M-svN9jLMv0JpE=" alt="dine in"class="center3"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Cow Milk</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://images.news18.com/ibnlive/uploads/2022/11/untitled-1-247-16694445044x3.jpg" alt="dine in"class="center4"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Goat Milk</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://static.toiimg.com/thumb/msid-99955117,width-1280,resizemode-4/99955117.jpg" alt="dine in"class="center2"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Ghee</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://images-prod.healthline.com/hlcmsresource/images/AN_images/healthiest-cheese-1296x728-swiss.jpg" alt="dine in"class="center5"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Cheese</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG/1200px-%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG" alt="dine in"class="center6"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Butter</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://img.freepik.com/premium-photo/plain-curd-yogurt-dahi-hindi-served-bowl-moody-background-selective-focus_466689-29302.jpg" alt="dine in"class="center6"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Curd</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWgpJpe48ZyJPWBGYJ52-Grr82x3euNiZ7q4l8fMAj6vAR_pw4BbwGQX-5s9B5GwX_hyQ&usqp=CAU" alt="dine in"class="center6"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Cream</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                        <div class="box2">
+                            <img style="border-radius: 100%;" src="https://www.shutterstock.com/shutterstock/videos/9688910/thumb/1.jpg?ip=x480" alt="dine in"class="center4"><h1 style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Tofu</h1>
+                                <a href="buynow.html"><button class="button">Buy Now</button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <footer>
+                <div class="footer1">
+                    <div class="footer2">
+                        <img src="C:\Users\Akshat Srivastava\Downloads\Screenshot 2023-10-26 170426 (2).png" alt="logo" class="footlogo">
+                        <p>Thank you for visiting our website for your grocery shopping! I hope you liked our products. Please do visit us again!</p>
+                    </div>
+                    <div class="footer2">
+                        <h3>ADDRESS</h3>
+                        <p>Lovely Professional University</p>
+                        <p>Jalandhar - Delhi, Grand Trunk Rd, Phagwara</p>
+                        <p>Punjab, INDIA(BHARAT)</p>
+                        <p>PIN-144001</p>
+                    </div>
+                    <div class="footer2">
+                        <h3>NAVIGATE</h3>
+                        <ul>
+                            <li onclick="location.href='food.html'">HOME</li>
+                            <li onclick="location.href='about us.html'">ABOUT</li>
+                            <li onclick="location.href='contact us.html'">CONTACT US</li>
+                        </ul>
+                    </div>
+                    <div class="footer2 ">
+                        <h3>ENGAGE</h3>
+                        <ul>
+                            <li onclick="location.href='https:https://www.linkedin.com/in/akshatsri051030/'">AKSHAT SRIVASTAVA</li>
+                            <li onclick="location.href='https:https://www.linkedin.com/in/durgesh-yadav-686929298/'">DURGESH YADAV</li>
+                            <li onclick="location.href='https:http://www.linkedin.com/akshat_raj126'">AKSHAT RAJ</li>
+                            <li onclick="location.href='https:http:https://www.linkedin.com/in/krishna-sharma-520725297/'">KRISHNA SHARMA</li>
+                        </ul>
+                    </div>
+                </div>
+                <hr>
+                <p class="copyright">GRABFROMUS © 2023- All Rights Reserved</p>
+            </footer> 
+        </body>
+    </head>
+</html>

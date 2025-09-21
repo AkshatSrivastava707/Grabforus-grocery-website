@@ -1,0 +1,26 @@
+                                                        JAVASCRIPT
+JS is case sensitive
+Js gives intstructions to computer
+can do calc
+used to make website interactive
+to create pop-up= alert('your words');
+order of operations= MDAS(Multiply divide add subtract[order precedence, multiply and divide have same priority and subtract and add have same priority brackets have highest priority])
+calc with floats are sometimes inaccurate
+to take a round off- Math.round(number)
+to check the type of value- typeof value
+onclick 
+to comment in Js we use- //
+multiline comment in Js- /*your statement*/
+we use console.log() to show something at console of the webpage
+variable is a kind of cotainer
+To create a variable- let variable-name = value;
+let creates a variable  
+during reassigning variable we dont use let we just only take variable name andits new value
+hortcut of variablename +=1 is variablename++
+camel case- starting variable will be lowercase other can be uppercase
+Kebabcase and Sneakcase cant be used in Js
+Comparisoion operatores: >,<,>=,<=,===,!==
+Priority of operators: mathematical>comparision
+Logical operators have lower priority
+|| is OR operator
+scope- its a limit where a variable exists

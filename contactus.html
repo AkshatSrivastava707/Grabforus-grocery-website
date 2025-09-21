@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Your Restaurant Name</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-image: url('https://lh4.googleusercontent.com/pfeY1BF4idq4MYZhvIqGnx6fKgo3pwI7PBxG8JJVoVgdJf06QXS7oFTaombu4EcxgLy6YPeLaA5JdXo6dBS5P4vHsXVlUUNxwnhco1k_PGrKie6rI19ej2o-Gq_BCl7wng=w1280');
+            background-size: cover; 
+            background-position: center center; 
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            color: #333;
+            color: black;
+        }
+        
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.9); /* Adjust the alpha value for transparency */
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 400px;
+        }
+        
+
+        h1 {
+            color: #e44d26; /* Adjust the color to match your restaurant's theme */
+            align-items: left;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: #e44d26; /* Adjust the color to match your restaurant's theme */
+            color: white;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #d04121; /* Adjust the color to match your restaurant's theme */
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>GRABFROMUS</h1>
+        <p>Thank you for choosing GRABFROMUS.
+           <br> Hungry for answers? We're here to help! Reach out and let's chat about your cravings or any questions you may have.
+        </p>
+
+        <form action="/submit_form.php" method="post">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+
+        <br>
+        <label for="YourQueries">Your Queries</label>
+
+        <select name="queries" id="Queries">
+          <option value="quer">--Please choose an option--</option>
+          <option value="quer1">Reservation Queries</option>
+          <option value="quer2">Menu Queries</option>
+          <option value="quer3">Special Requests</option>
+          <option value="quer4">Event and Catering Queries</option>
+          <option value="quer5">Contact Information</option>
+          <option value="quer6">Feedback and Reviews</option>
+        </select>
+
+        <br>
+
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+    <script>
+        console.log(2+2)
+    </script>
+</body>
+</html>

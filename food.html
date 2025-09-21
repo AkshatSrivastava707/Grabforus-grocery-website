@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html>
+    <title>Foods for you</title>
+    <head>
+        <meta name="viewport" content="width=reflexive, initial-scale=1.0">
+        <style>
+            body{
+                background-image: url("https://images.unsplash.com/photo-1458253756247-1e4ed949191b?auto=format&fit=crop&q=80&w=1000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZGFyayUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfHwwfHx8MA%3D%3D");
+                background-repeat: no-repeat;
+                background-position: fixed;
+                background-attachment: fixed;
+                background-size:cover;
+                background-blend-mode: darken;
+                background-color: rgba(0,0,0,0.7);
+                margin:0%;
+                margin: 0%;
+            }
+            ul{
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+                overflow: hidden;
+            }
+            li{
+                float: left;
+            }
+            li a{
+                display: block;
+                padding: 8px;
+                color: azure;
+                text-decoration: none;
+                font-size: 20px;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            li a:hover{
+                background-color: rgba(255,255,255,0.7);
+            }
+           
+            input{
+                float: right;
+            }
+            .div1{
+                height:660px;
+                background-color:rgba(0, 0, 0,0.5);
+            }
+            .container{
+                width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .box{
+                width: 40%;
+                float: left;
+                background-color: rgba(0,0,0,0.5) ;
+                border-radius: 5px;
+                padding: 60px;
+                
+            }
+            .center{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 50%;
+            }
+            .center2{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 70%;
+            }
+            .center3{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 55%;
+            }
+            .center4{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 61%;
+            }
+            .div2{
+                height:1200px;
+                background-color:rgb(0, 0, 0);
+            }
+            .box2{
+                width: 20%;
+                float: left;
+                background-color: rgb(0,0,0) ;
+                border-radius: 5px;
+                padding: 60px;
+                border: 1px solid white;
+                box-shadow: 5px 10px;
+                margin: 10px;
+            }
+            .box3{
+                width: 70%;
+                float: right;
+                border-radius: 5px;
+                padding: 60px;
+                border: 1px solid white;
+                box-shadow: 5px 10px;
+            }
+            .center:hover{
+               transform: scale(1.2); 
+            }
+            .box2:hover{
+               transform: scale(1.2); 
+            } 
+            .button{
+                border-radius: 30%;
+                height: 50px;
+                width: 100px;
+                border-color: azure;
+                color: azure;
+                background-color: rgba(0,0,0,0.7);
+            }
+            .button:hover{
+                transform: scale(1.2);
+            }
+            .div3{
+                width: 300px;
+                padding: 50px;
+                margin: 50px;
+                color: azure;
+                background-color: rgba(0,0,0,0.7);
+            }
+            footer{
+                width: 100%;
+                position: relative;
+                bottom: 0;
+                color: #fff;
+                padding: 100px 0 30px;
+                font-size: 13px;
+                line-height: 20px;
+                background: rgba( 0,0,0,0.7) url(https://media.istockphoto.com/id/1257043592/photo/black-shopping-basket-on-black-background.jpg?s=612x612&w=0&k=20&c=GWuNHR_GEds3RbXygpUAeNEndmDzsfOkx3ZjiaHsXyM=);
+                background-size: cover;
+                background-blend-mode: darken;
+            }
+            .footer1{
+                width: 85%;
+                margin: auto;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: flex-start;
+                justify-content: space-between;
+            }
+            .footer2{
+                flex-basis: 25%;
+                padding: 10px;
+            }
+            .footer2:nth-child(2), .footer2:nth-child(3){
+                flex-basis: 15%;
+            }
+            .footlogo{
+                width: 80px;
+                margin-bottom: 20px;
+                border-radius: 50px;
+            }
+            .footer2 h3{
+                width: fit-content;
+                margin-bottom: 40px;
+                position: relative;
+            }
+            .footer2 ul li{
+                list-style: none;
+                margin-bottom: 12px;
+                cursor: pointer;
+            }
+            .footer2 ul li a{
+                text-decoration: none;
+                color: white;
+            }
+            hr{
+                width: 90%;
+                border: 0;
+                border-bottom: 1px solid gray;
+                margin: 20px auto;
+            }
+            .copyright{
+                text-align: center;
+            }
+            .sechead1{
+                text-align: center;
+                font-size: 40px;
+                padding-top: 80px;
+            }
+            #one{font-family: Georgia, 'Times New Roman', Times, serif;color: aliceblue;text-align: center;font-size: 50px;}
+            #two{font-family: Georgia, 'Times New Roman', Times, serif;color: aliceblue;text-align: center;font-size: 20px;}
+            #three{font-family:Arial, Helvetica, sans-serif;background-color: lavenderblush;color: black;}
+        </style>
+        <body>
+            <ul>
+                <li><a href="food.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li><a href="register.html">Register</a></li>
+                <input type="button" value="Search">&nbsp;&nbsp;<input style="background-color: rgba(0,0,0,0.7);border-radius: 5px;height: 30px;font-family: 'Times New Roman', Times, serif;width: 100;color: azure;" type="search" placeholder="Search from here"&nbsp;>
+            </ul>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1 id="one">GRABFROMUS&nbsp;&nbsp;<img style="border-radius: 10%;height: 80px;" src="C:\Users\Akshat Srivastava\Downloads\Screenshot 2023-10-26 170426 (1).png"></h1>
+            <h3 id="two">The grocery we deliver with lots of love to you</h3>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <div class="div1">
+                <div class="container">
+                    <br>
+                    <h1 style="text-align: center;font-size: 40px;"><em>Our Delivery Options</em></h1>
+                    <div class="box">
+                        <br>
+                        <img style="border-radius: 100%;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEuKlkYdyFlwzb4PZCH2lgNJn_Tv2ARa5XEQ&usqp=CAU" alt="dine in"class="center">
+                        <h3 style="text-align: center; font-size: 30px;">Order Online</h3>
+                        <div class="visible-content">
+                            <p style="text-align: center;font-size: 20;"></p>
+                        </div></div>
+                    <div class="box">
+                        <br>
+                        <img style="border-radius: 100%;" src="data:image/png;base64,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" alt="dine in"class="center">
+                        <h3 style="text-align: center; font-size: 30px;">Takeaway</h3>
+                        <div class="visible-content">
+                            <p style="text-align: center;font-size: 20;"></p>
+                        </div> </div>
+                </div>
+            </div>
+            <div class="div2">
+                <div class="container">
+                    <br>
+                    <div class="box2">
+                        <br>
+                        <img style="border-radius: 100%;" src="https://img.freepik.com/premium-photo/fat-healthy-milk-bottle-cheese-dairy-product-isolated-white_124507-31408.jpg?w=2000" alt="dine in"class="center2">
+                        <h3 style="text-align: center; font-size: 30px;color: white;font-family: 'Times New Roman', Times, serif;">Dairy Products</h3>
+                        <div class="visible-content">
+                            <p style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Want to grab some dairy products? Don't worry we are here for you with exciting offers on dairy products! You just wish to have one, we are promising the quality in the whole city,<em>Only for you!</em></p>
+                            <a href="dairy.html"><button class="button">Buy Now</button></a>
+                        </div></div>
+                        <div class="box2">
+                            <br>
+                            <img style="border-radius: 100%;" src="https://c4.wallpaperflare.com/wallpaper/331/672/8/coffee-4k-for-download-for-pc-wallpaper-preview.jpg" alt="dine in"class="center2">
+                            <h3 style="text-align: center; font-size: 30px;color: white;font-family: 'Times New Roman', Times, serif;">Beverages</h3>
+                            <div class="visible-content">
+                                <p style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Feeling thristy? We have the solution, buy soft drinks for you and your friends and family, we care for you and try to give every moment of happiness to you which we can! We always provide you best quality</p>
+                                <a href="beverages.html"><button class="button">Buy Now</button></a>
+                            </div></div>  
+                            <div class="box2">
+                                <br>
+                                <img style="border-radius: 100%;" src="data:image/jpeg;base64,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" alt="dine in"class="center3">
+                                <h3 style="text-align: center; font-size: 30px;color: white;font-family: 'Times New Roman', Times, serif;">Breads</h3>
+                                <div class="visible-content">
+                                    <p style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Starving for breads? We have different varieties of bread, made with lots of love and hard work! Direct from the lands of farmers to our factory and then to you with love!</p>
+                                    <a href="breads.html"><button class="button">Buy Now</button></a>
+                                </div></div>  
+                                <div class="box2">
+                                    <br>
+                                    <img style="border-radius: 100%;" src="https://static.toiimg.com/photo/70364232.cms" alt="dine in"class="center4">
+                                    <h3 style="text-align: center; font-size: 30px;color: white;font-family: 'Times New Roman', Times, serif;">Flours</h3>
+                                    <div class="visible-content">
+                                        <p style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Try different types of flours at your home. Flours from beautiful lands, selected from beautiful crops, and grinded in machines with love so that you can enjoy a good quality bread at your home!</p>
+                                        <a href="flour.html"><button class="button">Buy Now</button></a>
+                                    </div></div>  
+                                    <div class="box2">
+                                        <br>
+                                        <img style="border-radius: 100%;" src="https://www.futurefit.co.uk/wp-content/uploads/2019/09/shutterstock_726842485-scaled.jpg" alt="dine in"class="center2">
+                                        <h3 style="text-align: center; font-size: 30px;color: white;font-family: 'Times New Roman', Times, serif;">Meat</h3>
+                                        <div class="visible-content">
+                                            <p style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">Some extra nutrition you want to intake, you can intake from meats. Direct from the grasslands and ponds and rivers,  we have fresh chicken, mutton, fish and eggs in varieties! Choose what you want!</p>
+                                            <a href="meat.html"><button class="button">Buy Now</button></a>
+                                        </div></div>     
+                                        <div class="box2">
+                                            <br>
+                                            <img style="border-radius: 100%;" src="https://www.allthatgrows.in/cdn/shop/articles/Feat_Image-Harvesting_1024x1024.jpg?v=1638522633" alt="dine in"class="center2">
+                                            <h3 style="text-align: center; font-size: 30px;color: white;font-family: 'Times New Roman', Times, serif;">Vegetables</h3>
+                                            <div class="visible-content">
+                                                <p style="text-align: center;font-size: 25;color: white;font-family: 'Times New Roman', Times, serif;">It's grren! Everyone needs vegeatbles in daily life, green stuff gives you a healthy and fit life and we really do care about your health, so we brought green and fresh vegetables for you from the famrs!</em></p>
+                                                <a href="vegetables.html"><button class="button">Buy Now</button></a>
+                                            </div></div>
+            </div>
+            <br>
+            <br>
+            <br>
+            <br> 
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <hr>
+            <footer>
+                <div class="footer1">
+                    <div class="footer2">
+                        <img src="C:\Users\Akshat Srivastava\Downloads\Screenshot 2023-10-26 170426 (2).png" alt="logo" class="footlogo">
+                        <p>Thank you for visiting our website for your grocery shopping! I hope you liked our products. Please do visit us again!</p>
+                    </div>
+                    <div class="footer2">
+                        <h3>ADDRESS</h3>
+                        <p>Lovely Professional University</p>
+                        <p>Jalandhar - Delhi, Grand Trunk Rd, Phagwara</p>
+                        <p>Punjab, INDIA(BHARAT)</p>
+                        <p>PIN-144001</p>
+                    </div>
+                    <div class="footer2">
+                        <h3>NAVIGATE</h3>
+                        <ul>
+                            <li onclick="location.href='food.html'">HOME</li>
+                            <li onclick="location.href='about us.html'">ABOUT</li>
+                            <li onclick="location.href='contact us.html'">CONTACT US</li>
+                        </ul>
+                    </div>
+                    <div class="footer2 ">
+                        <h3>ENGAGE</h3>
+                        <ul>
+                            <li onclick="location.href='https:https://www.linkedin.com/in/akshatsri051030/'">AKSHAT SRIVASTAVA</li>
+                            <li onclick="location.href='https:https://www.linkedin.com/in/durgesh-yadav-686929298/'">DURGESH YADAV</li>
+                            <li onclick="location.href='https:http://www.linkedin.com/akshat_raj126'">AKSHAT RAJ</li>
+                            <li onclick="location.href='https:http:https://www.linkedin.com/in/krishna-sharma-520725297/'">KRISHNA SHARMA</li>
+                        </ul>
+                    </div>
+                </div>
+                <hr>
+                <p class="copyright">GRABFROMUS © 2023- All Rights Reserved</p>
+            </footer>   
+            <script>
+                alert('hello');
+            </script> 
+        </body>
+    </head>
+</html>
